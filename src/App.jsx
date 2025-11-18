@@ -95,10 +95,8 @@ const handleSubmit = (e) => {
   closeForm();
 };
 
-
-
   const handleOutsideClick = (e) => {
-    if (e.target.className === "modal-overlay") closeForm();
+    if (e.target.className === "modal") closeForm();
   };
 
   return (
